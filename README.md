@@ -91,9 +91,6 @@ If you wish to utilize Watari-ARM64-Studio for profit-generating or commercial
 purposes, you are legally required to obtain explicit, written permission and a
 separate commercial license from the author.
 
-Contact for Commercial Licensing: chauhanyogesh9512@gmail.com
-
-
 ---
 
 🧪 4. Arch Linux (Termux PRoot) Testing Instructions
