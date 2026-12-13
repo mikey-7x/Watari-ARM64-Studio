@@ -20,7 +20,7 @@ Watari is a suite of highly advanced, self-contained compilation environments de
 📦 1-Step Installation
 ```bash
 wget https://raw.githubusercontent.com/mikey-7x/Watari-ARM64-Studio/refs/heads/main/watari.sh
-chmod +x install_watari.sh
+chmod +x watari.sh
 ./watari.sh
 source ~/.bashrc
 ```
